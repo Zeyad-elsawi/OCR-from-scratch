@@ -1,0 +1,32 @@
+# OCR Project - Python Dependencies
+# ===================================
+# Install all at once with: pip install -r requirements.txt
+
+# Deep Learning Framework
+tensorflow>=2.10.0
+torch>=2.0.0
+easyocr>=1.7.0
+
+# Computer Vision
+opencv-python>=4.5.0
+
+# Data Science & ML
+numpy>=1.23.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Dataset Management
+kagglehub>=0.2.0
+
+# Web App (NEW!)
+streamlit>=1.28.0
+pillow>=10.0.0
+
+# Optional but recommended
+# jupyter>=1.0.0  # Uncomment if you want to use Jupyter notebooks
+# ipykernel>=6.0.0  # Uncomment for Jupyter kernel support
+

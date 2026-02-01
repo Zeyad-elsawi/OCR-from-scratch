@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+
+# Large datasets (uncomment to track; use Git LFS for big files)
+sroie_local/
+arabic_real_data/
+SROIE2019/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
