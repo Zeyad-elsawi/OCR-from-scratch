@@ -74,7 +74,7 @@ Follow these instructions to set up and run the project on your local machine.
 **1. Clone the Repository**
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/Zeyad-elsawi/OCR-from-scratch>
 cd OCR
 ```
 
